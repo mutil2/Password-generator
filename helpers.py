@@ -1,0 +1,43 @@
+LETTERS = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
+NUMBERS = "0123456789"
+SPECIALS = "!@#$%^&*()"
+TEXTS = {
+    "ru": {
+        "title": "Генератор паролей",
+        "length_label": "Длина пароля",
+        "length_placeholder": "Введите длину",
+        "level_label": "Сложность пароля",
+        "level_1": "Только буквы",
+        "level_2": "Буквы + цифры",
+        "level_3": "Буквы + цифры + спецсимволы",
+        "quantity_label": "Количество паролей (1–99)",
+        "quantity_placeholder": "Введите количество",
+        "generate_button": "Сгенерировать",
+        "err_title": "Ошибка",
+        "err_length_nan": "Длина пароля должна быть числом.",
+        "err_quantity_nan": "Количество паролей должно быть числом.",
+        "err_quantity_range": "Количество паролей должно быть от 1 до 99.",
+        "err_len_lvl1": "Для сложности 1 длина должна быть не меньше 1.",
+        "err_len_lvl2": "Для сложности 2 длина должна быть не меньше 2.",
+        "err_len_lvl3": "Для сложности 3 длина должна быть не меньше 3.",
+    },
+    "en": {
+        "title": "Password Generator",
+        "length_label": "Password length",
+        "length_placeholder": "Enter length",
+        "level_label": "Password complexity",
+        "level_1": "Letters only",
+        "level_2": "Letters + digits",
+        "level_3": "Letters + digits + symbols",
+        "quantity_label": "Number of passwords (1–99)",
+        "quantity_placeholder": "Enter amount",
+        "generate_button": "Generate",
+        "err_title": "Error",
+        "err_length_nan": "Password length must be a number.",
+        "err_quantity_nan": "Password count must be a number.",
+        "err_quantity_range": "Password count must be between 1 and 99.",
+        "err_len_lvl1": "For level 1 length must be at least 1.",
+        "err_len_lvl2": "For level 2 length must be at least 2.",
+        "err_len_lvl3": "For level 3 length must be at least 3.",
+    },
+}

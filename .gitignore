@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.tmp
+
+# Virtual env
+venv/
+env/
+.venv/
+.env/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# IDE stuff
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
